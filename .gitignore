@@ -1,0 +1,15 @@
+build/
+.env
+.env.*
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.exe
+.cache/
+*.log
+compile_commands.json
+.claude/settings.local.json
+.vscode/*.log
+CMakeUserPresets.json
